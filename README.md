@@ -15,16 +15,6 @@
   <a href="https://voyagewang.github.io/#life"><img src="https://img.shields.io/badge/WeChat-yuji020311-58609b?style=flat-square&logo=wechat&logoColor=white&labelColor=2b3147" alt="WeChat" /></a>
 </p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snapshot-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snapshot-light.svg" />
-    <img alt="Research Snapshot" src="./assets/snapshot-light.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
-
 ### About Me
 
 I am a third-year M.S. student at **Shenzhen International Graduate School, Tsinghua University**, supervised by [Prof. Yansong Tang](https://andytang15.github.io/) in the **IVG@SZ** group. Currently, I am a Research Intern on the [**Baidu ERNIE**](https://ernie.baidu.com/) team, working on long-document pretraining data (**ERNIE 5.5 Flash Base**) and the knowledge work agent (**ERNIE 5.5 Flash Preview**). Previously, I interned at **Kuaishou Kling AI** and **IDEA Research Institute (CVR Lab)**, and received my B.S. from **UESTC** (Outstanding Graduate, Top 1%).
