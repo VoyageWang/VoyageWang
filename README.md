@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://voyagewang.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img alt="Yuji Wang · Tsinghua University & Baidu ERNIE" src="./assets/hero-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Yuji Wang · Tsinghua University & Baidu ERNIE" src="./assets/banner-light.svg" width="100%" />
     </picture>
   </a>
 </div>
